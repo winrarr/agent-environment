@@ -24,14 +24,15 @@ Draft concise, copy-ready text from the user's latest project facts. This skill 
 - **Task:** a concrete execution step beneath an eligible parent item. In this team's ADO process, a Task has a title only.
 - **Spike:** a time-boxed investigation whose output is a decision or recommendation, not an implementation commitment. Include a timebox or owner only if supplied.
 
-## Hierarchy and decomposition
+## Required hierarchy
 
-Follow the team's hierarchy:
+All work items must fit this hierarchy; only the listed parent-child relationships are valid.
 
-- Initiative → Epic → Feature or Technical Enabler Feature.
+- Initiative → Epic.
+- Epic → Feature or Technical Enabler Feature.
 - Feature → User Story, Spike, or Dependency. The Feature → User Story link is intended even though its arrow is missing from the diagram.
-- A Technical Enabler Story must be a child of a Technical Enabler Feature.
-- Task → User Story, Spike, Dependency, Technical Enabler Story, Risk, Service Request, Incident, Bug, or Technical Dept.
+- Technical Enabler Feature → Technical Enabler Story.
+- User Story, Spike, Dependency, Technical Enabler Story, Risk, Service Request, Incident, Bug, or Technical Dept → Task.
 - A Full Risk Assessment may link to a User Story.
 
 Keep stories focused on outcomes; use child Tasks for requested implementation steps. Do not create a separate story for each PR by default.
