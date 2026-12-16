@@ -28,9 +28,9 @@ Codex and Copilot CLI receive each complete skill directory. Claude Code receive
 By default, `./install` installs every skill for Codex, Claude Code, and Copilot CLI. Use repeatable `--agent` and `--skill` options to limit the installation; selecting agents also installs the global instructions for those agents:
 
 ```sh
-./install --agent copilot --skill github-repository-auth
+./install --agent copilot --skill repository-auth
 ./install --agent codex --agent copilot --skill route-new-project --skill user-story-design
-./check --agent copilot --skill github-repository-auth
+./check --agent copilot --skill repository-auth
 ```
 
 Omitting `--agent` selects all agents, and omitting `--skill` selects all skills. `./check` accepts the same selectors. The installer only adds or refreshes selected links; it leaves existing installations for unselected agents and skills untouched.
